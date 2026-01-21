@@ -1,0 +1,17 @@
+# Terraform / Terragrunt
+.terraform/
+.terragrunt-cache/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Kubernetes
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+*.env
